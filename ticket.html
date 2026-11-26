@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messagerie médicale - Ticket</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Messagerie médicale</h1>
+    <div class="user">
+      <span id="doctor-name"></span>
+      <button id="logout" class="btn-light" type="button">Déconnexion</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="tickets.html" class="retour">&larr; Retour aux tickets</a>
+
+    <section id="ticket-info" class="fiche"></section>
+
+    <section class="fiche">
+      <h3>Changer le statut</h3>
+      <div id="actions" class="actions"></div>
+    </section>
+
+    <section class="fiche">
+      <h3>Conversation</h3>
+      <div id="conversation" class="conversation"></div>
+      <form id="message-form" class="message-form">
+        <input type="text" id="message-input" autocomplete="off">
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/donnees.js"></script>
+  <script src="js/ticket.js"></script>
+</body>
+</html>

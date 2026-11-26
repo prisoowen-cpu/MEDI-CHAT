@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messagerie médicale - Tickets</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Messagerie médicale</h1>
+    <div class="user">
+      <span id="doctor-name"></span>
+      <button id="logout" class="btn-light" type="button">Déconnexion</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Tickets des patients</h2>
+
+    <section class="filters">
+      <input type="search" id="search" placeholder="Rechercher un patient ou un motif">
+      <select id="filter-statut">
+        <option value="">Tous les statuts</option>
+        <option>Créé</option>
+        <option>En cours</option>
+        <option>En attente client</option>
+        <option>Résolu</option>
+        <option>Clos</option>
+      </select>
+      <select id="filter-urgence">
+        <option value="">Toutes les urgences</option>
+        <option>Haute</option>
+        <option>Normale</option>
+        <option>Basse</option>
+      </select>
+    </section>
+
+    <p id="count" class="count"></p>
+    <ul id="ticket-list" class="ticket-list"></ul>
+  </main>
+
+  <script src="js/donnees.js"></script>
+  <script src="js/tickets.js"></script>
+</body>
+</html>
